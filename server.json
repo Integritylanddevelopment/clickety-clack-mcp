@@ -1,0 +1,11 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-07-09/server.schema.json",
+  "name": "io.github.Integritylanddevelopment/clickety-clack",
+  "description": "Let your AI click, type and fill forms on your own Windows PC. Tested with Claude and Codex. Free beta.",
+  "repository": {
+    "url": "https://github.com/Integritylanddevelopment/clickety-clack-mcp",
+    "source": "github"
+  },
+  "version": "1.5.0",
+  "websiteUrl": "https://crappstore.com/clickety-clack/"
+}
